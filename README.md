@@ -1,10 +1,5 @@
 # ☕🍜 무인판매점 매출 분석 대시보드
 
-![Tableau](https://img.shields.io/badge/Tableau-Dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Sales](https://img.shields.io/badge/Sales-Analysis-4CAF50?style=for-the-badge)
-![Coffee](https://img.shields.io/badge/Coffee-53%25-blue?style=for-the-badge)
-![Ramen](https://img.shields.io/badge/Ramen-31%25-red?style=for-the-badge)
-
 ---
 
 ## 📝 개요  
